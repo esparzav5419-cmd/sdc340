@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">valentin esparza - temperature conversion</string>
+    <string name="img_temp">Thermometer image</string>
+    <string name="txt_title">Temperature Conversion</string>
+    <string name="hint">Enter temperature</string>
+    <string name="rad_f_to_c">Fahrenheit to Celsius (°F to °C)</string>
+    <string name="rad_c_to_f">Celsius to Fahrenheit (°C to °F)</string>
+    <string name="btn_convert">Convert</string>
+</resources>
